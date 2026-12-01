@@ -48,8 +48,7 @@ Judge pipeline:
 ```bash
 pip install openai
 export OPENAI_API_KEY=...        # read from the environment, never stored in the code
-cd judge_pipeline
-python run_eval.py --verbose
+python judge_pipeline/run_eval.py --verbose --output results.csv   # run from the repo root
 ```
 
 Classifier (downloads two small Hugging Face models on first run):
