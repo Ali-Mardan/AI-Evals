@@ -41,7 +41,7 @@ rubric.py            ← rubric definition
 | Chain-of-thought before scoring | Reduces anchoring bias; forces reasoning |
 | JSON structured output | Eliminates ambiguous free-text parsing |
 | Retry + fallback regex | LLM outputs are non-deterministic; hard failures happen |
-| Separate judge model from evaluated models | Avoids self-enhancement bias |
+| Judge model kept fixed across runs | Scores stay comparable. Note: in this run the judge (gpt-4o-mini) is also one of the evaluated models, so self-enhancement bias is possible |
 | Anchored scales (not just 1-5) | Each score value is defined, reducing inter-judge variance |
 
 ---
@@ -75,15 +75,14 @@ python run_eval.py --output my_results.csv
 - `accuracy`, `reasoning_quality`, `completeness`, `conciseness`, `overall` (scores 1-5)
 - `*_reason` — judge's one-sentence justification per dimension
 
-Console summary:
+Console summary for the committed `results.csv` (5 questions per model):
 ```
-📊 SUMMARY — Average Scores by Model
 Dimension              gpt-3.5-turbo       gpt-4o-mini
-accuracy               3.80                4.40
-reasoning_quality      3.20                4.20
-completeness           4.00                4.60
-conciseness            3.60                4.00
-overall                3.65                4.30
+accuracy               4.80                5.00
+reasoning_quality      4.80                5.00
+completeness           4.80                5.00
+conciseness            4.40                4.40
+overall                4.72                4.88
 ```
 
 ---
