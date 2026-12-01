@@ -4,8 +4,7 @@ run_eval.py — End-to-end evaluation pipeline.
 Sends the same questions to two models (gpt-3.5-turbo vs gpt-4o-mini),
 then judges both responses using our multi-layered rubric judge.
 
-This directly mirrors Rise Data Labs' goal:
-  "automate evaluation of frontier models against complex, multi-layered rubrics"
+Goal: automate evaluation of frontier models against complex, multi-layered rubrics.
 
 Usage:
     python run_eval.py                  # runs full eval, saves results.csv

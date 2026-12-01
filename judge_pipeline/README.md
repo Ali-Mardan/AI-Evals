@@ -2,8 +2,6 @@
 
 A minimal but production-minded pipeline that evaluates frontier AI models against a **multi-layered rubric**, using GPT-4o-mini as the judge.
 
-Built to demonstrate the core architecture of automated model evaluation — the problem Rise Data Labs is solving at scale.
-
 ---
 
 ## What It Does

@@ -1,13 +1,13 @@
 # 🏗️ LLM-as-a-Judge Architecture — Crash Course
 
-> **Context**: Crash course for Rise Data Labs internship — building a platform that automates evaluation of frontier models using LLM-as-a-Judge with multi-layered rubrics.
+> **Context**: Crash course on building a platform that automates evaluation of frontier models using LLM-as-a-Judge with multi-layered rubrics.
 > **Status in knowledge map:** 🔄 In Progress
 
 ---
 
-## What This Role Is Really About
+## What the Problem Is
 
-Rise Data Labs wants to build a **scalable eval pipeline** that:
+The goal is a **scalable eval pipeline** that:
 - Takes a model's output (from GPT-4, Claude, Gemini, etc.)
 - Runs it through a judge LLM using structured, multi-criteria rubrics
 - Returns a score/verdict *automatically*, replacing slow human reviewers
@@ -181,4 +181,4 @@ compare_to_human_labels(results, ground_truth)
 
 ---
 
-*Crash course for Rise Data Labs internship | March 2026*
+*Crash course on LLM-as-a-Judge | March 2026*

@@ -10,9 +10,9 @@ Track your understanding across all topics. Update this regularly as you learn.
 
 ---
 
-## 🚨 Priority: Rise Data Labs Internship (LLM-as-a-Judge)
+## 🚨 Priority: LLM-as-a-Judge
 
-> Crash course: [`evals/llm_judge_architecture.md`](./evals/llm_judge_architecture.md) | Email draft: [`rise_data_labs_reply.md`](./rise_data_labs_reply.md)
+> Crash course: [`evals/llm_judge_architecture.md`](./evals/llm_judge_architecture.md)
 
 | Topic | Status | Notes |
 |---|---|---|
